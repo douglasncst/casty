@@ -1,4 +1,4 @@
-name: Bug report
+name: Bug report (xray-mouth)
 description: Report reproducible incorrect behavior using synthetic data.
 title: "[Bug]: "
 labels: [bug]

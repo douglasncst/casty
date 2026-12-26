@@ -81,7 +81,7 @@ Fold both into a `workspaces` root, shared lockfile, shared root
 
 **B**, if and when #10 is actually merged: keep `lastfm/` as a sibling
 top-level package exactly as it already is, add a `paths: [lastfm/**]`-scoped
-CI workflow for it (mirroring `.github/workflows/ci.yml`'s shape: `npm ci`,
+CI workflow for it (mirroring `.github/workflows/cli-ci.yml`'s shape: `npm ci`,
 typecheck, test, build, run from `lastfm/`), and give it its own
 `dependabot.yml` entry (`directory: "/lastfm"`) so its `vitest@2` gets the
 same kind of update this round gave the root package. Move to **A** only if

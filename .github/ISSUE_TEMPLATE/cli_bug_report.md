@@ -1,5 +1,5 @@
 ---
-name: Bug report
+name: Bug report (DCForge CLI)
 about: Something in DCForge doesn't work as expected
 title: ""
 labels: bug
